@@ -1,0 +1,6 @@
+{
+  "name": "Time-Series Moving Average Methods",
+  "description": "Interactive educational toolkit and live simulation lab for Moving Average Methods (SMA, Centered SMA, WMA, EMA) with real-time time-series smoothing and forecasting demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
